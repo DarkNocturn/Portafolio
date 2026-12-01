@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- EDITAR: cambia el título y la descripción que aparecen en la pestaña del navegador. -->
+  <meta name="description" content="Portafolio de Benjamin Santander: modelado 3D y videojuegos.">
+  <title>Benjamin Santander | Portafolio</title>
+
+  <!-- Tipografías y hoja de estilos. No es necesario modificar estas líneas. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+
+    <!-- ENCABEZADO -->
+    <header class="topbar">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">BS<span>.</span></span>
+        <span>BENJAMIN SANTANDER / 3D</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+      </nav>
+
+      <!-- EDITAR: reemplaza el correo por el tuyo. -->
+      <a class="nav-cta" href="mailto:benjamin.s.chamorro@gmail.com">Hablemos <span>↗</span></a>
+    </header>
+
+    <main>
+      <!-- PRESENTACIÓN: personaliza el texto, tu especialidad y los enlaces de contacto. -->
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <!-- EDITAR: puedes cambiar este mensaje de disponibilidad. -->
+          <p class="eyebrow"><span class="status-dot"></span> DISPONIBLE PARA NUEVOS PROYECTOS</p>
+
+          <!-- EDITAR: escribe una frase corta que describa tu trabajo. -->
+          <h1>Modelo mundos.<br><span class="outlined">Construyo</span> experiencias<span class="accent">.</span></h1>
+          <p class="hero-description">
+            Soy <strong>Benjamin Santander</strong>, estudiante de Ingeniería en Realidad Virtual.
+            Me interesa el modelado 3D en Blender y quiero dar vida a personajes y escenarios.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">Ver mis proyectos <span>↓</span></a>
+            <!-- EDITAR: utiliza el mismo correo que colocaste en el encabezado. -->
+            <a class="text-link" href="mailto:benjamin.s.chamorro@gmail.com">Contactar <span>↗</span></a>
+          </div>
+
+          <!-- EDITAR: reemplaza estas áreas por tus especialidades. -->
+          <div class="hero-meta">
+            <span>UNITY</span><i></i><span>GAMEPLAY</span><i></i><span>BLENDER</span>
+          </div>
+        </div>
+
+        <!-- Ilustración con el cupcake modelado en Blender. -->
+        <div class="hero-art" aria-label="Cupcake modelado en 3D">
+          <div class="art-grid"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <img class="hero-model" src="img/cupcake.png" alt="Cupcake modelado en Blender">
+          <div class="floating-card card-code"><span class="card-label">CURRENT BUILD</span><strong>CUPCAKE</strong><span class="build-status">● MODELO 3D</span></div>
+          <div class="floating-card card-coord">X: 04.28<br>Y: 12.06<br>Z: 08.91</div>
+          <span class="art-cross cross-one">＋</span>
+          <span class="art-cross cross-two">＋</span>
+          <span class="art-caption">A WORLD IN PROGRESS</span>
+        </div>
+        <div class="scroll-note"><span class="scroll-line"></span> SCROLL PARA EXPLORAR</div>
+      </section>
+
+      <!-- PROYECTOS: completa las tres tarjetas. Puedes duplicar una si necesitas más. -->
+      <section class="projects section-wrap" id="proyectos">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / MI TRABAJO</p><h2>Proyectos<span class="accent">.</span></h2></div>
+          <p class="section-intro">Una selección de trabajos de modelado y animación 3D que he realizado.</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- TARJETA 1: imagen, título, descripción y enlace. -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="img/pileta.jpg" alt="Pileta texturizada y su malla retopologizada">
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Retopología de una pileta</h3>
+                <p>Retopología en Blender: el modelo pasó de cerca de 1 millón de caras a 359.</p>
+              </div>
+            </div>
+            <a class="project-button" href="img/pileta.jpg" target="_blank" rel="noopener noreferrer">Ver imágenes <span>↗</span></a>
+          </article>
+
+          <!-- TARJETA 2: reemplaza todos los datos de ejemplo por los de tu segundo proyecto. -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="img/escenario.jpg" alt="Escenario recreado con cupcake y ventilador">
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Recreación de escenario</h3>
+                <p>Trabajo en grupo de recreación de un escenario. Mi aporte fue modelar el cupcake y el ventilador.</p>
+              </div>
+            </div>
+            <a class="project-button" href="img/escenario.jpg" target="_blank" rel="noopener noreferrer">Ver escenario <span>↗</span></a>
+          </article>
+
+          <!-- TARJETA 3: reemplaza todos los datos de ejemplo por los de tu tercer proyecto. -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="img/animacion.jpg" alt="Cuadro de la animación del cubo y la esfera">
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Animación simple</h3>
+                <p>Animación corta hecha en Blender: un cubo se desplaza con una esfera encima que sale disparada al frenar.</p>
+              </div>
+            </div>
+            <a class="project-button" href="img/animacion.mp4" target="_blank" rel="noopener noreferrer">Ver video <span>↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <!-- SOBRE MÍ: escribe una presentación personal breve. -->
+      <section class="about section-wrap" id="sobre-mi">
+        <div class="about-index"><p class="eyebrow">02 / SOBRE MÍ</p><span class="big-index">02</span></div>
+        <div class="about-content">
+          <h2>La tecnología es el medio.<br><span class="muted">La experiencia es el objetivo.</span></h2>
+          <p>Estudio Ingeniería en Realidad Virtual en la Universidad Bernardo O'Higgins. Me gustan los juegos con una narrativa fuerte, los de ritmo y los de terror. Tengo experiencia moderada en modelado 3D y poca experiencia en programación. Mi objetivo es llegar a ser reconocido por algún modelo de personaje o por una zona modelada en 3D.</p>
+          <!-- EDITAR: reemplaza el correo por el tuyo. -->
+          <a class="text-link" href="mailto:benjamin.s.chamorro@gmail.com">Contactarme <span>↗</span></a>
+        </div>
+      </section>
+
+      <!-- HABILIDADES: cambia las herramientas y conocimientos por los que realmente dominas. -->
+      <section class="skills section-wrap" id="habilidades">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / HABILIDADES</p><h2>Lo que hago<span class="accent">.</span></h2></div>
+          <p class="section-intro">Herramientas y conocimientos que utilizo en mis proyectos.</p>
+        </div>
+        <div class="skill-list">
+          <div class="skill-row"><span class="skill-num">01</span><h3>Modelado 3D</h3><p>Retopología · UV · Texturizado · Rigging · Animación</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-num">02</span><h3>Edición de imagen</h3><p>Photoshop</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-num">03</span><h3>Motor de videojuegos</h3><p>Unity</p><span class="skill-arrow">↗</span></div>
+        </div>
+      </section>
+
+      <!-- CONTACTO: cambia el correo visible y el enlace mailto por tu dirección real. -->
+      <section class="contact" id="contacto">
+        <div class="contact-inner">
+          <p class="eyebrow">04 / CONTACTO</p>
+          <h2>¿Creamos algo<br>juntos<span class="accent">?</span></h2>
+          <a class="contact-button" href="mailto:benjamin.s.chamorro@gmail.com">benjamin.s.chamorro@gmail.com <span>↗</span></a>
+        </div>
+        <div class="contact-decoration">LET'S<br>BUILD<br><span>WORLDS.</span></div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA: personaliza tu frase, año y enlaces a redes o plataformas. -->
+    <footer class="footer">
+      <a class="brand" href="#inicio"><span class="brand-mark">BS<span>.</span></span><span>BENJAMIN SANTANDER / 3D</span></a>
+      <p>Modelando historias, un escenario a la vez.</p>
+      <div class="social-links">
+        <a href="https://github.com/DarkNocturn" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+        <a href="https://www.linkedin.com/in/benjamin-santander-b5b153409/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+      </div>
+      <span class="copyright">© 2026 BENJAMIN SANTANDER</span>
+    </footer>
+
+  </div>
+</body>
+</html>
